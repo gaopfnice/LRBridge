@@ -1,0 +1,2 @@
+job_id	job_group	model_id	source_type	seed	cif_path	n_contacts_5A	n_polar_atom_pairs_3_5A	sasa_ligand_A2	sasa_receptor_A2	sasa_complex_A2	total_buried_area_A2	half_total_burial_A2
+POS_EGF_EGFR	POSITIVE_CONTROL	PDB_1IVO_assembly1	EXPERIMENTAL_PDB	NA	inputs/structures/positive_control/1IVO-assembly1.cif	207	38	8046.0235355509785	50668.255646336765	52780.632142538634	5933.647039349111	2966.8235196745554

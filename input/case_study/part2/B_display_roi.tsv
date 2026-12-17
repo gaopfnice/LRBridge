@@ -1,0 +1,7 @@
+patient	panel_id	roi_row	roi_col	rule	tile_um
+P1CRC	R17	100	700	tile with most positive bins; tie row then col	800
+P2CRC	R17	600	400	tile with most positive bins; tie row then col	800
+P5CRC	R17	200	100	tile with most positive bins; tie row then col	800
+P1CRC	R18	100	600	tile with most positive bins; tie row then col	800
+P2CRC	R18	100	600	tile with most positive bins; tie row then col	800
+P5CRC	R18	200	400	tile with most positive bins; tie row then col	800

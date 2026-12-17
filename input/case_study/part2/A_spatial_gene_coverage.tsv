@@ -1,0 +1,7 @@
+patient	gene_set	n_defined	n_measured	n_common
+P1CRC	Collagen	44	44	44
+P1CRC	Core matrisome	275	270	270
+P2CRC	Collagen	44	44	44
+P2CRC	Core matrisome	275	270	270
+P5CRC	Collagen	44	44	44
+P5CRC	Core matrisome	275	270	270

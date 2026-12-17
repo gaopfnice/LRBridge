@@ -1,0 +1,315 @@
+gene_set	gene
+Collagen	COL10A1
+Collagen	COL11A1
+Collagen	COL11A2
+Collagen	COL12A1
+Collagen	COL13A1
+Collagen	COL14A1
+Collagen	COL15A1
+Collagen	COL16A1
+Collagen	COL17A1
+Collagen	COL18A1
+Collagen	COL19A1
+Collagen	COL1A1
+Collagen	COL1A2
+Collagen	COL20A1
+Collagen	COL21A1
+Collagen	COL22A1
+Collagen	COL23A1
+Collagen	COL24A1
+Collagen	COL25A1
+Collagen	COL26A1
+Collagen	COL27A1
+Collagen	COL28A1
+Collagen	COL2A1
+Collagen	COL3A1
+Collagen	COL4A1
+Collagen	COL4A2
+Collagen	COL4A3
+Collagen	COL4A4
+Collagen	COL4A5
+Collagen	COL4A6
+Collagen	COL5A1
+Collagen	COL5A2
+Collagen	COL5A3
+Collagen	COL6A1
+Collagen	COL6A2
+Collagen	COL6A3
+Collagen	COL6A5
+Collagen	COL6A6
+Collagen	COL7A1
+Collagen	COL8A1
+Collagen	COL8A2
+Collagen	COL9A1
+Collagen	COL9A2
+Collagen	COL9A3
+Core matrisome	ABI3BP
+Core matrisome	ACAN
+Core matrisome	ADIPOQ
+Core matrisome	AEBP1
+Core matrisome	AGRN
+Core matrisome	AMBN
+Core matrisome	AMELX
+Core matrisome	AMELY
+Core matrisome	ANOS1
+Core matrisome	ASPN
+Core matrisome	BCAN
+Core matrisome	BGLAP
+Core matrisome	BGN
+Core matrisome	BMPER
+Core matrisome	BSPH1
+Core matrisome	CCN1
+Core matrisome	CCN2
+Core matrisome	CCN3
+Core matrisome	CCN4
+Core matrisome	CCN5
+Core matrisome	CCN6
+Core matrisome	CDCP2
+Core matrisome	CHAD
+Core matrisome	CHADL
+Core matrisome	CILP
+Core matrisome	CILP2
+Core matrisome	COCH
+Core matrisome	COL10A1
+Core matrisome	COL11A1
+Core matrisome	COL11A2
+Core matrisome	COL12A1
+Core matrisome	COL13A1
+Core matrisome	COL14A1
+Core matrisome	COL15A1
+Core matrisome	COL16A1
+Core matrisome	COL17A1
+Core matrisome	COL18A1
+Core matrisome	COL19A1
+Core matrisome	COL1A1
+Core matrisome	COL1A2
+Core matrisome	COL20A1
+Core matrisome	COL21A1
+Core matrisome	COL22A1
+Core matrisome	COL23A1
+Core matrisome	COL24A1
+Core matrisome	COL25A1
+Core matrisome	COL26A1
+Core matrisome	COL27A1
+Core matrisome	COL28A1
+Core matrisome	COL2A1
+Core matrisome	COL3A1
+Core matrisome	COL4A1
+Core matrisome	COL4A2
+Core matrisome	COL4A3
+Core matrisome	COL4A4
+Core matrisome	COL4A5
+Core matrisome	COL4A6
+Core matrisome	COL5A1
+Core matrisome	COL5A2
+Core matrisome	COL5A3
+Core matrisome	COL6A1
+Core matrisome	COL6A2
+Core matrisome	COL6A3
+Core matrisome	COL6A5
+Core matrisome	COL6A6
+Core matrisome	COL7A1
+Core matrisome	COL8A1
+Core matrisome	COL8A2
+Core matrisome	COL9A1
+Core matrisome	COL9A2
+Core matrisome	COL9A3
+Core matrisome	COLQ
+Core matrisome	COMP
+Core matrisome	CRELD1
+Core matrisome	CRELD2
+Core matrisome	CRIM1
+Core matrisome	CRISPLD1
+Core matrisome	CRISPLD2
+Core matrisome	CTHRC1
+Core matrisome	DCN
+Core matrisome	DMBT1
+Core matrisome	DMP1
+Core matrisome	DPT
+Core matrisome	DSPP
+Core matrisome	ECM1
+Core matrisome	ECM2
+Core matrisome	EDIL3
+Core matrisome	EFEMP1
+Core matrisome	EFEMP2
+Core matrisome	EGFLAM
+Core matrisome	ELN
+Core matrisome	ELSPBP1
+Core matrisome	EMID1
+Core matrisome	EMILIN1
+Core matrisome	EMILIN2
+Core matrisome	EMILIN3
+Core matrisome	EPYC
+Core matrisome	ESM1
+Core matrisome	EYS
+Core matrisome	FBLN1
+Core matrisome	FBLN2
+Core matrisome	FBLN5
+Core matrisome	FBLN7
+Core matrisome	FBN1
+Core matrisome	FBN2
+Core matrisome	FBN3
+Core matrisome	FGA
+Core matrisome	FGB
+Core matrisome	FGG
+Core matrisome	FGL1
+Core matrisome	FGL2
+Core matrisome	FMOD
+Core matrisome	FN1
+Core matrisome	FNDC1
+Core matrisome	FNDC7
+Core matrisome	FNDC8
+Core matrisome	FRAS1
+Core matrisome	GAS6
+Core matrisome	GLDN
+Core matrisome	HAPLN1
+Core matrisome	HAPLN2
+Core matrisome	HAPLN3
+Core matrisome	HAPLN4
+Core matrisome	HMCN1
+Core matrisome	HMCN2
+Core matrisome	HSPG2
+Core matrisome	IBSP
+Core matrisome	IGFALS
+Core matrisome	IGFBP1
+Core matrisome	IGFBP2
+Core matrisome	IGFBP3
+Core matrisome	IGFBP4
+Core matrisome	IGFBP5
+Core matrisome	IGFBP6
+Core matrisome	IGFBP7
+Core matrisome	IGFBPL1
+Core matrisome	IMPG1
+Core matrisome	IMPG2
+Core matrisome	INTS14
+Core matrisome	INTS6L
+Core matrisome	KCP
+Core matrisome	KERA
+Core matrisome	LAMA1
+Core matrisome	LAMA2
+Core matrisome	LAMA3
+Core matrisome	LAMA4
+Core matrisome	LAMA5
+Core matrisome	LAMB1
+Core matrisome	LAMB2
+Core matrisome	LAMB3
+Core matrisome	LAMB4
+Core matrisome	LAMC1
+Core matrisome	LAMC2
+Core matrisome	LAMC3
+Core matrisome	LGI1
+Core matrisome	LGI2
+Core matrisome	LGI3
+Core matrisome	LGI4
+Core matrisome	LRG1
+Core matrisome	LTBP1
+Core matrisome	LTBP2
+Core matrisome	LTBP3
+Core matrisome	LTBP4
+Core matrisome	LUM
+Core matrisome	MATN1
+Core matrisome	MATN2
+Core matrisome	MATN3
+Core matrisome	MEPE
+Core matrisome	MFAP1
+Core matrisome	MFAP2
+Core matrisome	MFAP3
+Core matrisome	MFAP4
+Core matrisome	MFAP5
+Core matrisome	MFGE8
+Core matrisome	MGP
+Core matrisome	MMRN1
+Core matrisome	MMRN2
+Core matrisome	MXRA5
+Core matrisome	NCAN
+Core matrisome	NDNF
+Core matrisome	NELL1
+Core matrisome	NELL2
+Core matrisome	NID1
+Core matrisome	NID2
+Core matrisome	NPNT
+Core matrisome	NTN1
+Core matrisome	NTN3
+Core matrisome	NTN4
+Core matrisome	NTNG1
+Core matrisome	NTNG2
+Core matrisome	NYX
+Core matrisome	OGN
+Core matrisome	OIT3
+Core matrisome	OMD
+Core matrisome	OPTC
+Core matrisome	OTOG
+Core matrisome	OTOL1
+Core matrisome	PAPLN
+Core matrisome	PCOLCE
+Core matrisome	PCOLCE2
+Core matrisome	PODN
+Core matrisome	PODNL1
+Core matrisome	POSTN
+Core matrisome	PRELP
+Core matrisome	PRG2
+Core matrisome	PRG3
+Core matrisome	PRG4
+Core matrisome	PXDN
+Core matrisome	PXDNL
+Core matrisome	RELN
+Core matrisome	RSPO1
+Core matrisome	RSPO2
+Core matrisome	RSPO3
+Core matrisome	RSPO4
+Core matrisome	SBSPON
+Core matrisome	SLIT1
+Core matrisome	SLIT2
+Core matrisome	SLIT3
+Core matrisome	SMOC1
+Core matrisome	SMOC2
+Core matrisome	SNED1
+Core matrisome	SPARC
+Core matrisome	SPARCL1
+Core matrisome	SPOCK1
+Core matrisome	SPOCK2
+Core matrisome	SPOCK3
+Core matrisome	SPON1
+Core matrisome	SPON2
+Core matrisome	SPP1
+Core matrisome	SRGN
+Core matrisome	SRPX
+Core matrisome	SRPX2
+Core matrisome	SVEP1
+Core matrisome	TECTA
+Core matrisome	TECTB
+Core matrisome	TGFBI
+Core matrisome	THBS1
+Core matrisome	THBS2
+Core matrisome	THBS3
+Core matrisome	THBS4
+Core matrisome	THSD4
+Core matrisome	TINAG
+Core matrisome	TINAGL1
+Core matrisome	TNC
+Core matrisome	TNFAIP6
+Core matrisome	TNN
+Core matrisome	TNR
+Core matrisome	TNXB
+Core matrisome	TSKU
+Core matrisome	TSPEAR
+Core matrisome	USH2A
+Core matrisome	VCAN
+Core matrisome	VIT
+Core matrisome	VTN
+Core matrisome	VWA1
+Core matrisome	VWA2
+Core matrisome	VWA3A
+Core matrisome	VWA3B
+Core matrisome	VWA5A
+Core matrisome	VWA5B1
+Core matrisome	VWA5B2
+Core matrisome	VWA7
+Core matrisome	VWCE
+Core matrisome	VWDE
+Core matrisome	VWF
+Core matrisome	ZP1
+Core matrisome	ZP2
+Core matrisome	ZP3
+Core matrisome	ZP4
+Core matrisome	ZPLD1

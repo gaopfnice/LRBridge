@@ -1,0 +1,41 @@
+cv:
+  n_repeats: 20
+  n_folds: 5
+  base_seed: 2026
+  inner_val_ratio: 0.1
+  threshold: 0.5
+features:
+  residue_cap: 256
+  residue_segments: 64
+graph:
+  sim_top_k: 15
+  sim_min_cosine: 0.0
+  train_edge_dropout: 0.0
+  zscore_similarity: true
+model:
+  mode: full
+  use_residue_branch: true
+  use_sim_edges: true
+  fusion_type: learned
+  seq_hidden_dim: 256
+  seq_res_hidden_dim: 96
+  seq_conv_kernels:
+  - 3
+  - 5
+  seq_attn_heads: 4
+  seq_dropout: 0.35
+  graph_hidden_dim: 128
+  graph_num_layers: 3
+  graph_dropout: 0.3
+training:
+  epochs: 40
+  batch_size: 128
+  lr: 0.0012
+  weight_decay: 0.003
+  grad_clip_norm: 2.0
+  early_stop_patience: 10
+  aux_seq_loss_weight: 0.4
+  aux_graph_loss_weight: 0.4
+  refit_outer: true
+  min_refit_epochs: 4
+  amp_dtype: bfloat16

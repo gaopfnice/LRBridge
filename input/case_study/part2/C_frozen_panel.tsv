@@ -1,0 +1,20 @@
+panel_id	hypothesis	ligand	receptor	sender	receiver	doi	evidence_type	scope	note
+R01	H1_stroma_tumor	HGF	MET	CAF	Tumor	10.1038/ncb2048	functional_context	primary	Myofibroblast-conditioned medium/HGF; broad CAF proxy; replication reported mixed results (PMID 31215867).
+R02	H2_stroma_myeloid	IL1A	IL1R1	TAM	CAF	10.1038/s41467-022-29366-6	inferred_cytokine_axis	proxy	Paper proposes cytokines; broad cell classes; IL1RAP accessory chain not captured; not direct binding truth.
+R03	H2_stroma_myeloid	IL1B	IL1R1	TAM	CAF	10.1038/s41467-022-29366-6	inferred_cytokine_axis	proxy	Paper proposes cytokines; broad cell classes; IL1RAP accessory chain not captured; not direct binding truth.
+R04	H2_stroma_myeloid	TGFB1	TGFBR1&TGFBR2	TAM	CAF	10.1038/s41467-022-29366-6	inferred_cytokine_axis	primary	Exact full receptor complex; broad TAM/CAF proxy; paper proposes TGFB1.
+R05	H3_immune_hub	CXCL9	CXCR3	Tumor	CD8_T	10.1016/j.cell.2021.08.003	spatial_expression_hypothesis	primary	Activated T and IFN-responsive malignant/myeloid programs; broad classes are proxies; MMRd-enriched, not universal.
+R06	H3_immune_hub	CXCL9	CXCR3	Tumor	CD4_T	10.1016/j.cell.2021.08.003	spatial_expression_hypothesis	primary	Activated T and IFN-responsive malignant/myeloid programs; broad classes are proxies; MMRd-enriched, not universal.
+R07	H3_immune_hub	CXCL9	CXCR3	TAM	CD8_T	10.1016/j.cell.2021.08.003	spatial_expression_hypothesis	primary	Activated T and IFN-responsive malignant/myeloid programs; broad classes are proxies; MMRd-enriched, not universal.
+R08	H3_immune_hub	CXCL9	CXCR3	TAM	CD4_T	10.1016/j.cell.2021.08.003	spatial_expression_hypothesis	primary	Activated T and IFN-responsive malignant/myeloid programs; broad classes are proxies; MMRd-enriched, not universal.
+R09	H3_immune_hub	CXCL10	CXCR3	Tumor	CD8_T	10.1016/j.cell.2021.08.003	spatial_expression_hypothesis	primary	Activated T and IFN-responsive malignant/myeloid programs; broad classes are proxies; MMRd-enriched, not universal.
+R10	H3_immune_hub	CXCL10	CXCR3	Tumor	CD4_T	10.1016/j.cell.2021.08.003	spatial_expression_hypothesis	primary	Activated T and IFN-responsive malignant/myeloid programs; broad classes are proxies; MMRd-enriched, not universal.
+R11	H3_immune_hub	CXCL10	CXCR3	TAM	CD8_T	10.1016/j.cell.2021.08.003	spatial_expression_hypothesis	primary	Activated T and IFN-responsive malignant/myeloid programs; broad classes are proxies; MMRd-enriched, not universal.
+R12	H3_immune_hub	CXCL10	CXCR3	TAM	CD4_T	10.1016/j.cell.2021.08.003	spatial_expression_hypothesis	primary	Activated T and IFN-responsive malignant/myeloid programs; broad classes are proxies; MMRd-enriched, not universal.
+R13	H3_immune_hub	CXCL11	CXCR3	Tumor	CD8_T	10.1016/j.cell.2021.08.003	spatial_expression_hypothesis	primary	Activated T and IFN-responsive malignant/myeloid programs; broad classes are proxies; MMRd-enriched, not universal.
+R14	H3_immune_hub	CXCL11	CXCR3	Tumor	CD4_T	10.1016/j.cell.2021.08.003	spatial_expression_hypothesis	primary	Activated T and IFN-responsive malignant/myeloid programs; broad classes are proxies; MMRd-enriched, not universal.
+R15	H3_immune_hub	CXCL11	CXCR3	TAM	CD8_T	10.1016/j.cell.2021.08.003	spatial_expression_hypothesis	primary	Activated T and IFN-responsive malignant/myeloid programs; broad classes are proxies; MMRd-enriched, not universal.
+R16	H3_immune_hub	CXCL11	CXCR3	TAM	CD4_T	10.1016/j.cell.2021.08.003	spatial_expression_hypothesis	primary	Activated T and IFN-responsive malignant/myeloid programs; broad classes are proxies; MMRd-enriched, not universal.
+R17	H4_boundary	SPP1	CD44	TAM	Tumor	10.1038/s41588-025-02193-3	same_cohort_inference	primary	Same-cohort author inference; broad TAM proxy for SPP1+ subtype; not independent validation.
+R18	H4_boundary	SPP1	CD44	TAM	CD8_T	10.1038/s41588-025-02193-3	same_cohort_inference	primary	Same-cohort author inference; broad TAM proxy for SPP1+ subtype; not independent validation.
+R19	H4_boundary	B2M	KLRD1	TAM	CD8_T	10.1038/s41588-025-02193-3	same_cohort_inference	proxy	Reproduce reported database label only, not direct B2M binding; HLA-E/beta2m and CD94/NKG2 receptor context needed.

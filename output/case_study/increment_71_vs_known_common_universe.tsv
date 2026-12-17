@@ -1,0 +1,16 @@
+other	scope	delta_rho
+LIANA_cellphonedb	incoming	0.0166666666666666
+LIANA_cellphonedb	network	-0.029616825122443
+LIANA_cellphonedb	outgoing	-0.1166666666666666
+LIANA_consensus	incoming	0.0833333333333332
+LIANA_consensus	network	0.0453224677943779
+LIANA_consensus	outgoing	0.0
+LIANA_natmi	incoming	0.0166666666666666
+LIANA_natmi	network	0.0152117545375972
+LIANA_natmi	outgoing	0.0
+LIANA_singlecellsignalr	incoming	-0.0166666666666666
+LIANA_singlecellsignalr	network	-0.0049718072189982
+LIANA_singlecellsignalr	outgoing	0.0166666666666666
+Native_icellnet	incoming	0.05
+Native_icellnet	network	0.0078198954603447
+Native_icellnet	outgoing	-0.0166666666666666

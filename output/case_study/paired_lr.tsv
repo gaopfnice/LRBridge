@@ -1,0 +1,11 @@
+sender	receiver	ligand	receptor	source	n_evaluable	n_positive	n_negative	n_zero	median_effect	all_three_positive	all_three_negative	n_p2p5_evaluable	p2p5_median_effect
+Neutrophil	CD8_T	COL6A1	ITGA1	Known	3	0	3	0	-0.7931245840601006	False	True	2	-0.7602949207778134
+NK	Smooth_muscle	COL6A1	ITGA1	Known	3	0	3	0	-0.7402314862328535	False	True	2	-0.5073442101187953
+Neutrophil	Smooth_muscle	COL6A1	ITGA1	Known	3	0	3	0	-0.7401362168518058	False	True	2	-0.6392347191171988
+Smooth_muscle	Pericyte	LAMA5	BCAM	Known	3	0	3	0	-0.7395660197707061	False	True	2	-0.5540097692490946
+NK	Endothelial	COL6A1	ITGA1	Known	3	0	3	0	-0.7292057872798191	False	True	2	-0.4722289310390826
+Epithelial	Enteric_glial	MIF	CD74	Known	3	3	0	0	0.8199495636614995	True	False	2	0.746295216564328
+NK	Macrophage	CD24	SIGLEC10	Known	3	3	0	0	0.8216025846616242	True	False	2	0.6307539367915271
+Pericyte	NK	LAMB1	ITGA6	Known	3	3	0	0	0.8237343419431182	True	False	2	0.64592683503559
+Endothelial	Pericyte	COL1A1	ITGAV	Known	3	3	0	0	0.8413152468671579	True	False	2	0.8614921170135574
+NK	Enteric_glial	APP	CD74	Known	3	3	0	0	0.8604306760086068	True	False	2	0.793250275970149

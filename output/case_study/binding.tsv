@@ -1,0 +1,4 @@
+assay	context	label	pairs
+Shilts2022	False	detected	2
+Shilts2022	False	not_detected	37
+Shilts2022	True	not_detected	11

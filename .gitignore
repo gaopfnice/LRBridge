@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.pytest_cache/
+output/processed/
+output/features/
+output/cache/
+output/runs/
+output/predictions/
+*.pt
+*.ckpt
+*.h5

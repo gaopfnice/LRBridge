@@ -1,0 +1,81 @@
+# Audited raw dataset definitions for CRLM-LR (D1-D4)
+raw_root: input/raw
+processed_root: output/processed
+
+datasets:
+  d1_human:
+    display_name: "D1 human"
+    species: "human"
+    alignment_mode: "id_match"
+    matrix_path: "human/feature/interaction.csv"
+    ligand_fasta: "human/feature/ligand.txt"
+    receptor_fasta: "human/feature/receptor.txt"
+    ligand_meta_csv: "human/ligand_gen.csv"
+    receptor_meta_csv: "human/receptor_gen.csv"
+    precomputed_feature_dir: "human/feature"
+    expected_shape: [812, 780]
+    expected_positives: 3390
+    benchmark_targets:
+      auc: 0.9402
+      aupr: 0.9468
+      precision: 0.8878
+      recall: 0.8439
+      accuracy: 0.8676
+      f1: 0.8642
+
+  d2_mouse:
+    display_name: "D2 mouse"
+    species: "mouse"
+    alignment_mode: "positional_match"
+    matrix_path: "mouse/Related.csv"
+    ligand_fasta: "mouse/ligand650.csv"
+    receptor_fasta: "mouse/receptor588.csv"
+    ligand_gene_list: "mouse/l-gene650.csv"
+    receptor_gene_list: "mouse/r-gene588.csv"
+    expected_shape: [650, 588]
+    expected_positives: 2031
+    benchmark_targets:
+      auc: 0.9398
+      aupr: 0.9428
+      precision: 0.8724
+      recall: 0.8572
+      accuracy: 0.8646
+      f1: 0.8634
+
+  d3_mouse_heart:
+    display_name: "D3 mouse-heart"
+    species: "mouse"
+    alignment_mode: "positional_match"
+    matrix_path: "mouse-heart/Related.csv"
+    ligand_fasta: "mouse-heart/ligand574.csv"
+    receptor_fasta: "mouse-heart/receptor559.csv"
+    ligand_gene_list: "mouse-heart/l-gene574.csv"
+    receptor_gene_list: "mouse-heart/r-gene559.csv"
+    cross_check_pairs_csv: "mouse-heart/3-mouse-heart.csv"
+    expected_shape: [574, 559]
+    expected_positives: 2006
+    benchmark_targets:
+      auc: 0.9245
+      aupr: 0.9325
+      precision: 0.8480
+      recall: 0.8394
+      accuracy: 0.8426
+      f1: 0.8418
+
+  d4_human:
+    display_name: "D4 human"
+    species: "human"
+    alignment_mode: "id_match"
+    matrix_path: "dataset 4/ligand-receptor interaction.csv"
+    ligand_fasta: "dataset 4/ligand sequence.txt"
+    receptor_fasta: "dataset 4/receptor sequence.txt"
+    gene_map_tsv: "configs/d4_uniprot_genes.tsv"
+    expected_shape: [1129, 1335]
+    expected_positives: 6585
+    benchmark_targets:
+      auc: 0.9448
+      aupr: 0.9499
+      precision: 0.8907
+      recall: 0.8449
+      accuracy: 0.8698
+      f1: 0.8664

@@ -1,0 +1,983 @@
+sender	receiver	family	effect_score_share
+B	B	ECM-receptor	0.6584818427588346
+B	B	Other annotated	0.019217616549951
+B	B	Unannotated	-0.0412989933945396
+B	CD4_T	ECM-receptor	0.6117943798155949
+B	CD4_T	Other annotated	0.0052663178013113
+B	CD4_T	Unannotated	-0.013436703866343599
+B	CD8_T	ECM-receptor	0.7221990222786283
+B	CD8_T	Other annotated	0.02953460844587895
+B	CD8_T	Unannotated	-0.0197490315457508
+B	Dendritic	ECM-receptor	0.5603347022931527
+B	Dendritic	Growth factor	
+B	Dendritic	Other annotated	0.00403822853910845
+B	Dendritic	Unannotated	-0.0193463140342537
+B	Endothelial	ECM-receptor	-0.44332520355780203
+B	Endothelial	Growth factor	-0.07626758446179595
+B	Endothelial	Other annotated	-0.06497563294772091
+B	Endothelial	Unannotated	0.00965638169500775
+B	Enteric_glial	ECM-receptor	0.6744123430550437
+B	Enteric_glial	Growth factor	-0.011515031653202293
+B	Enteric_glial	Other annotated	0.2129386282512397
+B	Enteric_glial	Unannotated	-0.0486326448316306
+B	Epithelial	ECM-receptor	0.7023230940381993
+B	Epithelial	Growth factor	0.2010214073045771
+B	Epithelial	Other annotated	-0.14094272834602575
+B	Epithelial	Unannotated	-0.0131967069666404
+B	Fibroblast	ECM-receptor	0.489519282675588
+B	Fibroblast	Growth factor	-0.3085806426591361
+B	Fibroblast	Other annotated	0.0946677905685171
+B	Fibroblast	Unannotated	-0.0162381987931135
+B	Macrophage	ECM-receptor	0.7446665677583797
+B	Macrophage	Growth factor	-0.32839923002086613
+B	Macrophage	Other annotated	0.00028868524050694997
+B	Macrophage	Unannotated	-0.0075852605132763
+B	Mast	ECM-receptor	0.5610903421861575
+B	Mast	Growth factor	0.09741084008079015
+B	Mast	Other annotated	0.0089143129687507
+B	Mast	Unannotated	-0.0195440441452933
+B	NK	ECM-receptor	0.6480443122927952
+B	NK	Growth factor	
+B	NK	Other annotated	0.008669356609283401
+B	NK	Unannotated	-0.01423747525607165
+B	Neutrophil	ECM-receptor	0.7281002188902386
+B	Neutrophil	Growth factor	-0.23587460108233466
+B	Neutrophil	Other annotated	-0.01020710754405335
+B	Neutrophil	Unannotated	-0.013581755285957401
+B	Pericyte	ECM-receptor	0.1669162592959102
+B	Pericyte	Growth factor	-0.13555647722647898
+B	Pericyte	Other annotated	-0.023513884161371144
+B	Pericyte	Unannotated	-0.0053489161882646
+B	Smooth_muscle	ECM-receptor	0.6316922628059958
+B	Smooth_muscle	Growth factor	-0.3647197003030101
+B	Smooth_muscle	Other annotated	0.0459903963104423
+B	Smooth_muscle	Unannotated	-0.01998266319269815
+CD4_T	B	ECM-receptor	
+CD4_T	B	Immune checkpoint	
+CD4_T	B	Other annotated	0.049938652281181745
+CD4_T	B	Unannotated	-0.0182499714227181
+CD4_T	CD4_T	Chemokine	0.11259821017835604
+CD4_T	CD4_T	ECM-receptor	
+CD4_T	CD4_T	Other annotated	-0.0821213711154828
+CD4_T	CD4_T	Unannotated	0.00017602856967109974
+CD4_T	CD8_T	Chemokine	0.0410153498698516
+CD4_T	CD8_T	ECM-receptor	
+CD4_T	CD8_T	Other annotated	-0.0634221087299176
+CD4_T	CD8_T	Unannotated	-0.0004035528833447
+CD4_T	Dendritic	ECM-receptor	
+CD4_T	Dendritic	Immune checkpoint	-0.35438156455135844
+CD4_T	Dendritic	Other annotated	-0.05035223357080975
+CD4_T	Dendritic	Unannotated	0.01813952949037435
+CD4_T	Endothelial	Chemokine	-0.20840933373112386
+CD4_T	Endothelial	Growth factor	
+CD4_T	Endothelial	Immune checkpoint	-0.27828915860163495
+CD4_T	Endothelial	Other annotated	-0.034325374965387
+CD4_T	Endothelial	Unannotated	0.01028959769883705
+CD4_T	Enteric_glial	ECM-receptor	
+CD4_T	Enteric_glial	Growth factor	
+CD4_T	Enteric_glial	Other annotated	-0.1068561135642873
+CD4_T	Enteric_glial	Unannotated	-0.00029910954386604995
+CD4_T	Epithelial	ECM-receptor	
+CD4_T	Epithelial	Growth factor	
+CD4_T	Epithelial	Other annotated	-0.1184049551105317
+CD4_T	Epithelial	Unannotated	0.0034315001828489
+CD4_T	Fibroblast	ECM-receptor	
+CD4_T	Fibroblast	Growth factor	-0.545300865944695
+CD4_T	Fibroblast	Immune checkpoint	
+CD4_T	Fibroblast	Other annotated	-0.00854728188237595
+CD4_T	Fibroblast	Unannotated	-0.0077439118451268505
+CD4_T	Macrophage	Chemokine	-0.11286320986208545
+CD4_T	Macrophage	ECM-receptor	
+CD4_T	Macrophage	Growth factor	
+CD4_T	Macrophage	Immune checkpoint	0.0689229492148559
+CD4_T	Macrophage	Other annotated	-0.026817129380563846
+CD4_T	Macrophage	Unannotated	0.0036946709342825
+CD4_T	Mast	ECM-receptor	
+CD4_T	Mast	Growth factor	
+CD4_T	Mast	Other annotated	-0.1629759076469554
+CD4_T	Mast	Unannotated	-0.00103203522684445
+CD4_T	NK	Chemokine	0.06493370161135376
+CD4_T	NK	ECM-receptor	
+CD4_T	NK	Other annotated	-0.14883719638563755
+CD4_T	NK	Unannotated	0.0076089611904607505
+CD4_T	Neutrophil	Chemokine	
+CD4_T	Neutrophil	ECM-receptor	
+CD4_T	Neutrophil	Growth factor	
+CD4_T	Neutrophil	Other annotated	-0.04070911970256405
+CD4_T	Neutrophil	Unannotated	0.00460807788393795
+CD4_T	Pericyte	ECM-receptor	
+CD4_T	Pericyte	Growth factor	
+CD4_T	Pericyte	Immune checkpoint	
+CD4_T	Pericyte	Other annotated	-0.1542078110750901
+CD4_T	Pericyte	Unannotated	0.0031030077746471
+CD4_T	Smooth_muscle	ECM-receptor	
+CD4_T	Smooth_muscle	Other annotated	-0.2670498194648945
+CD4_T	Smooth_muscle	Unannotated	0.007530747563065
+CD8_T	B	ECM-receptor	
+CD8_T	B	Growth factor	0.4580374900470551
+CD8_T	B	Immune checkpoint	
+CD8_T	B	Other annotated	0.11252125842077529
+CD8_T	B	Unannotated	-0.10412843071212124
+CD8_T	CD4_T	Chemokine	0.2485207414190806
+CD8_T	CD4_T	ECM-receptor	
+CD8_T	CD4_T	Growth factor	0.2568548596527191
+CD8_T	CD4_T	Immune checkpoint	
+CD8_T	CD4_T	Other annotated	-0.14233257351056836
+CD8_T	CD4_T	Unannotated	-0.03513669763473995
+CD8_T	CD8_T	Chemokine	0.14080855928779
+CD8_T	CD8_T	ECM-receptor	
+CD8_T	CD8_T	Growth factor	0.31852907068766334
+CD8_T	CD8_T	Immune checkpoint	
+CD8_T	CD8_T	Other annotated	-0.0983335832467388
+CD8_T	CD8_T	Unannotated	-0.02756084995840045
+CD8_T	Dendritic	ECM-receptor	
+CD8_T	Dendritic	Growth factor	0.45138490267897746
+CD8_T	Dendritic	Immune checkpoint	
+CD8_T	Dendritic	Other annotated	-0.04148869058433935
+CD8_T	Dendritic	Unannotated	-0.004351820471248
+CD8_T	Endothelial	Chemokine	-0.05481371283533955
+CD8_T	Endothelial	Growth factor	0.3017664677079366
+CD8_T	Endothelial	Immune checkpoint	
+CD8_T	Endothelial	Other annotated	-0.01342990140456
+CD8_T	Endothelial	Unannotated	0.013805803643367401
+CD8_T	Enteric_glial	ECM-receptor	
+CD8_T	Enteric_glial	Growth factor	0.6735983587240069
+CD8_T	Enteric_glial	Other annotated	0.02653862350896325
+CD8_T	Enteric_glial	Unannotated	-0.0204787297208015
+CD8_T	Epithelial	ECM-receptor	
+CD8_T	Epithelial	Growth factor	0.47625549356557717
+CD8_T	Epithelial	Immune checkpoint	
+CD8_T	Epithelial	Other annotated	0.01752569364871245
+CD8_T	Epithelial	Unannotated	-0.04849351626347355
+CD8_T	Fibroblast	ECM-receptor	
+CD8_T	Fibroblast	Growth factor	0.23342559499871754
+CD8_T	Fibroblast	Immune checkpoint	
+CD8_T	Fibroblast	Other annotated	0.10286498642369504
+CD8_T	Fibroblast	Unannotated	-0.02264411750532535
+CD8_T	Macrophage	Chemokine	0.0209088734534481
+CD8_T	Macrophage	ECM-receptor	
+CD8_T	Macrophage	Growth factor	0.5281179944770618
+CD8_T	Macrophage	Immune checkpoint	
+CD8_T	Macrophage	Other annotated	0.03257203114608885
+CD8_T	Macrophage	Unannotated	-0.02228471003156935
+CD8_T	Mast	ECM-receptor	
+CD8_T	Mast	Growth factor	0.3890271419821719
+CD8_T	Mast	Immune checkpoint	
+CD8_T	Mast	Other annotated	-0.25970202121091834
+CD8_T	Mast	Unannotated	-0.00448373241542385
+CD8_T	NK	Chemokine	0.21444096406938362
+CD8_T	NK	ECM-receptor	
+CD8_T	NK	Growth factor	0.3649954528511578
+CD8_T	NK	Immune checkpoint	
+CD8_T	NK	Other annotated	0.007162249367241448
+CD8_T	NK	Unannotated	-0.032554168833062
+CD8_T	Neutrophil	Chemokine	-0.026429459781364996
+CD8_T	Neutrophil	ECM-receptor	
+CD8_T	Neutrophil	Growth factor	0.34015179385565664
+CD8_T	Neutrophil	Immune checkpoint	
+CD8_T	Neutrophil	Other annotated	0.0023949943413507993
+CD8_T	Neutrophil	Unannotated	-0.0155807539575969
+CD8_T	Pericyte	ECM-receptor	
+CD8_T	Pericyte	Growth factor	0.22196108768862427
+CD8_T	Pericyte	Other annotated	-0.04617671613492701
+CD8_T	Pericyte	Unannotated	-0.00315575069582395
+CD8_T	Smooth_muscle	ECM-receptor	
+CD8_T	Smooth_muscle	Growth factor	0.28639057402119183
+CD8_T	Smooth_muscle	Other annotated	-0.15693797950042898
+CD8_T	Smooth_muscle	Unannotated	0.01727604927844115
+Dendritic	B	ECM-receptor	0.5131614887821894
+Dendritic	B	Growth factor	
+Dendritic	B	Immune checkpoint	0.01912612859295885
+Dendritic	B	Other annotated	-0.0634257752284172
+Dendritic	B	Unannotated	-0.009449098357307149
+Dendritic	CD4_T	Chemokine	0.25967395497110235
+Dendritic	CD4_T	ECM-receptor	0.4669440147637654
+Dendritic	CD4_T	Growth factor	
+Dendritic	CD4_T	Immune checkpoint	0.09703115894862505
+Dendritic	CD4_T	Other annotated	-0.050340617543545754
+Dendritic	CD4_T	Unannotated	-0.01194832917786715
+Dendritic	CD8_T	Chemokine	0.2079196942636626
+Dendritic	CD8_T	ECM-receptor	0.5800910823688163
+Dendritic	CD8_T	Growth factor	
+Dendritic	CD8_T	Immune checkpoint	-0.2034858301967804
+Dendritic	CD8_T	Other annotated	-0.01528175854588555
+Dendritic	CD8_T	Unannotated	-0.01097249468236385
+Dendritic	Dendritic	Chemokine	-0.10442284714164185
+Dendritic	Dendritic	ECM-receptor	0.441680868066819
+Dendritic	Dendritic	Growth factor	
+Dendritic	Dendritic	Immune checkpoint	-0.11805607187341571
+Dendritic	Dendritic	Other annotated	0.06993900793895985
+Dendritic	Dendritic	Unannotated	-0.029961891973631652
+Dendritic	Endothelial	Chemokine	0.5064105125617696
+Dendritic	Endothelial	ECM-receptor	
+Dendritic	Endothelial	Growth factor	0.028927556229535103
+Dendritic	Endothelial	Immune checkpoint	
+Dendritic	Endothelial	Other annotated	-0.09202045710489826
+Dendritic	Endothelial	Unannotated	0.01273656286220245
+Dendritic	Enteric_glial	ECM-receptor	0.5390193020717604
+Dendritic	Enteric_glial	Growth factor	0.22116099495094227
+Dendritic	Enteric_glial	Other annotated	0.00543174669023995
+Dendritic	Enteric_glial	Unannotated	-0.0202250526903008
+Dendritic	Epithelial	ECM-receptor	0.5686254949303172
+Dendritic	Epithelial	Growth factor	0.3752059807246824
+Dendritic	Epithelial	Immune checkpoint	
+Dendritic	Epithelial	Other annotated	-0.04926962676538665
+Dendritic	Epithelial	Unannotated	-0.012013724930257449
+Dendritic	Fibroblast	ECM-receptor	0.3079868007582817
+Dendritic	Fibroblast	Growth factor	-0.131394559226837
+Dendritic	Fibroblast	Immune checkpoint	
+Dendritic	Fibroblast	Other annotated	-0.0218608449028331
+Dendritic	Fibroblast	Unannotated	-0.0046468047523019
+Dendritic	Macrophage	ECM-receptor	0.5763246907715055
+Dendritic	Macrophage	Growth factor	-0.021579491021249453
+Dendritic	Macrophage	Immune checkpoint	-0.13401118356836655
+Dendritic	Macrophage	Other annotated	-0.01887333826593355
+Dendritic	Macrophage	Unannotated	-0.00419589255185
+Dendritic	Mast	ECM-receptor	0.34663251288767977
+Dendritic	Mast	Growth factor	0.14866297218651375
+Dendritic	Mast	Immune checkpoint	0.0342995302027567
+Dendritic	Mast	Other annotated	-0.0750870165711919
+Dendritic	Mast	Unannotated	-0.01604002360446445
+Dendritic	NK	Chemokine	0.28294669654083265
+Dendritic	NK	ECM-receptor	0.5235445912941112
+Dendritic	NK	Growth factor	
+Dendritic	NK	Immune checkpoint	-0.06955863772034052
+Dendritic	NK	Other annotated	-0.02007230711151995
+Dendritic	NK	Unannotated	-0.01282988165437065
+Dendritic	Neutrophil	Chemokine	
+Dendritic	Neutrophil	ECM-receptor	0.6115755489897093
+Dendritic	Neutrophil	Growth factor	0.07374833879108722
+Dendritic	Neutrophil	Immune checkpoint	-0.2475563836615857
+Dendritic	Neutrophil	Other annotated	-0.0307596827565575
+Dendritic	Neutrophil	Unannotated	-0.006850449271967001
+Dendritic	Pericyte	ECM-receptor	0.3839847896704468
+Dendritic	Pericyte	Growth factor	0.14782954161057754
+Dendritic	Pericyte	Other annotated	-0.1447532528691094
+Dendritic	Pericyte	Unannotated	0.01182983605150285
+Dendritic	Smooth_muscle	ECM-receptor	0.472247791729416
+Dendritic	Smooth_muscle	Growth factor	0.4440522313081144
+Dendritic	Smooth_muscle	Immune checkpoint	
+Dendritic	Smooth_muscle	Other annotated	-0.00082828407932065
+Dendritic	Smooth_muscle	Unannotated	-0.012415305809944752
+Endothelial	B	Chemokine	-0.15955446411433877
+Endothelial	B	ECM-receptor	0.17295746277467483
+Endothelial	B	Other annotated	-0.15613477957977479
+Endothelial	B	Unannotated	0.0388851159795179
+Endothelial	CD4_T	Chemokine	-0.12706286371917314
+Endothelial	CD4_T	ECM-receptor	0.2460538004850354
+Endothelial	CD4_T	Immune checkpoint	
+Endothelial	CD4_T	Other annotated	-0.0124939175330569
+Endothelial	CD4_T	Unannotated	-0.00540753389891955
+Endothelial	CD8_T	Chemokine	-0.07063436553976865
+Endothelial	CD8_T	ECM-receptor	0.37182620395419747
+Endothelial	CD8_T	Immune checkpoint	-0.16180730149968675
+Endothelial	CD8_T	Other annotated	-0.00114484081282525
+Endothelial	CD8_T	Unannotated	-0.007997636280234251
+Endothelial	Dendritic	Chemokine	-0.19101598284884647
+Endothelial	Dendritic	ECM-receptor	0.27389127665629753
+Endothelial	Dendritic	Growth factor	-0.1397603424473454
+Endothelial	Dendritic	Immune checkpoint	-0.1953506093590894
+Endothelial	Dendritic	Other annotated	0.05405305446015625
+Endothelial	Dendritic	Unannotated	-0.019452399818380303
+Endothelial	Endothelial	Chemokine	-0.4012313958813245
+Endothelial	Endothelial	ECM-receptor	-0.326084415410342
+Endothelial	Endothelial	Growth factor	-0.1192778164627552
+Endothelial	Endothelial	Other annotated	-0.11330311793927539
+Endothelial	Endothelial	Unannotated	0.02406823814680975
+Endothelial	Enteric_glial	Chemokine	-0.41178083097654267
+Endothelial	Enteric_glial	ECM-receptor	0.36734315866385236
+Endothelial	Enteric_glial	Growth factor	-0.054703986814018495
+Endothelial	Enteric_glial	Other annotated	0.1093984574761193
+Endothelial	Enteric_glial	Unannotated	-0.0195163848968749
+Endothelial	Epithelial	Chemokine	0.07364674296514195
+Endothelial	Epithelial	ECM-receptor	0.42556959342928813
+Endothelial	Epithelial	Growth factor	0.2750388543041092
+Endothelial	Epithelial	Other annotated	-0.0033767556654430986
+Endothelial	Epithelial	Unannotated	-0.02130678839325935
+Endothelial	Fibroblast	Chemokine	-0.2463817446299359
+Endothelial	Fibroblast	ECM-receptor	0.13657813782263684
+Endothelial	Fibroblast	Growth factor	-0.047218098703445746
+Endothelial	Fibroblast	Other annotated	0.041459788709475504
+Endothelial	Fibroblast	Unannotated	-0.00408817527968595
+Endothelial	Macrophage	Chemokine	-0.15730935763346027
+Endothelial	Macrophage	ECM-receptor	0.3685801971683069
+Endothelial	Macrophage	Growth factor	0.0623571791012141
+Endothelial	Macrophage	Immune checkpoint	-0.1913531858451932
+Endothelial	Macrophage	Other annotated	0.011675286602833648
+Endothelial	Macrophage	Unannotated	-0.007599647450600849
+Endothelial	Mast	Chemokine	0.4135347147826606
+Endothelial	Mast	ECM-receptor	0.09438061502681885
+Endothelial	Mast	Growth factor	-0.23119279765235465
+Endothelial	Mast	Immune checkpoint	0.24933447931584574
+Endothelial	Mast	Other annotated	-0.029071666485032552
+Endothelial	Mast	Unannotated	-0.014566899203022298
+Endothelial	NK	Chemokine	-0.1730981314966906
+Endothelial	NK	ECM-receptor	0.2959622582295368
+Endothelial	NK	Growth factor	-0.1319206890607535
+Endothelial	NK	Immune checkpoint	
+Endothelial	NK	Other annotated	0.01706340497756995
+Endothelial	NK	Unannotated	-0.01006611471990345
+Endothelial	Neutrophil	Chemokine	-0.050404411405626896
+Endothelial	Neutrophil	ECM-receptor	0.494213490059723
+Endothelial	Neutrophil	Growth factor	-0.19409086690406047
+Endothelial	Neutrophil	Immune checkpoint	-0.22139117659203783
+Endothelial	Neutrophil	Other annotated	5.5768562765499876e-05
+Endothelial	Neutrophil	Unannotated	-0.0118748423967388
+Endothelial	Pericyte	Chemokine	-0.4464764790387477
+Endothelial	Pericyte	ECM-receptor	-0.21192678444476754
+Endothelial	Pericyte	Growth factor	-0.007706076845910452
+Endothelial	Pericyte	Other annotated	-0.1128060119855081
+Endothelial	Pericyte	Unannotated	0.0162918550695486
+Endothelial	Smooth_muscle	Chemokine	0.3520275944698988
+Endothelial	Smooth_muscle	ECM-receptor	0.3458607120370957
+Endothelial	Smooth_muscle	Growth factor	-0.37662533771651263
+Endothelial	Smooth_muscle	Other annotated	0.02072104312945345
+Endothelial	Smooth_muscle	Unannotated	-0.006037130370205174
+Enteric_glial	B	Chemokine	0.261975937464645
+Enteric_glial	B	ECM-receptor	0.0750632521220225
+Enteric_glial	B	Other annotated	-0.11803763101877884
+Enteric_glial	B	Unannotated	0.00914126932191095
+Enteric_glial	CD4_T	Chemokine	
+Enteric_glial	CD4_T	ECM-receptor	0.0937033555158525
+Enteric_glial	CD4_T	Other annotated	-0.0636197843461113
+Enteric_glial	CD4_T	Unannotated	0.0021539528535108503
+Enteric_glial	CD8_T	Chemokine	
+Enteric_glial	CD8_T	ECM-receptor	0.10917522151293829
+Enteric_glial	CD8_T	Other annotated	0.0514832369283838
+Enteric_glial	CD8_T	Unannotated	-0.0294095249747705
+Enteric_glial	Dendritic	Chemokine	
+Enteric_glial	Dendritic	ECM-receptor	0.14796793064411504
+Enteric_glial	Dendritic	Growth factor	
+Enteric_glial	Dendritic	Other annotated	0.028757208175962497
+Enteric_glial	Dendritic	Unannotated	-0.01245186484853545
+Enteric_glial	Endothelial	Chemokine	-0.17671989080518255
+Enteric_glial	Endothelial	ECM-receptor	-0.022105319351836003
+Enteric_glial	Endothelial	Growth factor	-0.04397880862204315
+Enteric_glial	Endothelial	Other annotated	-0.10366489421080216
+Enteric_glial	Endothelial	Unannotated	0.00644388825498085
+Enteric_glial	Enteric_glial	ECM-receptor	0.27263830701495434
+Enteric_glial	Enteric_glial	Growth factor	-0.34112305317683494
+Enteric_glial	Enteric_glial	Other annotated	0.15569754285925025
+Enteric_glial	Enteric_glial	Unannotated	-0.01836608164847365
+Enteric_glial	Epithelial	Chemokine	
+Enteric_glial	Epithelial	ECM-receptor	0.2235032813525378
+Enteric_glial	Epithelial	Growth factor	-0.17188695651836555
+Enteric_glial	Epithelial	Other annotated	0.0484659090598919
+Enteric_glial	Epithelial	Unannotated	-0.0237477622335254
+Enteric_glial	Fibroblast	Chemokine	
+Enteric_glial	Fibroblast	ECM-receptor	0.051468655446818605
+Enteric_glial	Fibroblast	Growth factor	-0.2784674034793114
+Enteric_glial	Fibroblast	Other annotated	-0.10099178912452836
+Enteric_glial	Fibroblast	Unannotated	0.01354622020899255
+Enteric_glial	Macrophage	Chemokine	
+Enteric_glial	Macrophage	ECM-receptor	0.25482272517762317
+Enteric_glial	Macrophage	Growth factor	-0.2654600879696185
+Enteric_glial	Macrophage	Other annotated	-0.02387233620612725
+Enteric_glial	Macrophage	Unannotated	-0.0096265151474953
+Enteric_glial	Mast	ECM-receptor	0.1031484437689586
+Enteric_glial	Mast	Growth factor	0.36338136522559006
+Enteric_glial	Mast	Other annotated	-0.05584512588638915
+Enteric_glial	Mast	Unannotated	-0.010618470926289349
+Enteric_glial	NK	Chemokine	
+Enteric_glial	NK	ECM-receptor	0.1949036981067085
+Enteric_glial	NK	Growth factor	0.102406956173107
+Enteric_glial	NK	Other annotated	0.09079593953359436
+Enteric_glial	NK	Unannotated	-0.025935748231246954
+Enteric_glial	Neutrophil	Chemokine	
+Enteric_glial	Neutrophil	ECM-receptor	0.3032509357660028
+Enteric_glial	Neutrophil	Growth factor	0.10188379172319464
+Enteric_glial	Neutrophil	Other annotated	-0.03141608620956425
+Enteric_glial	Neutrophil	Unannotated	-0.024782629705428202
+Enteric_glial	Pericyte	Chemokine	
+Enteric_glial	Pericyte	ECM-receptor	0.05239412071828845
+Enteric_glial	Pericyte	Growth factor	-0.17209128306323984
+Enteric_glial	Pericyte	Other annotated	-0.083624417226503
+Enteric_glial	Pericyte	Unannotated	0.011378129079157799
+Enteric_glial	Smooth_muscle	Chemokine	
+Enteric_glial	Smooth_muscle	ECM-receptor	0.20009497346166735
+Enteric_glial	Smooth_muscle	Growth factor	-0.403855871220393
+Enteric_glial	Smooth_muscle	Other annotated	0.12710978781546695
+Enteric_glial	Smooth_muscle	Unannotated	-0.015045802439808149
+Epithelial	B	Chemokine	0.058731929058999044
+Epithelial	B	ECM-receptor	0.024685566356107
+Epithelial	B	Growth factor	
+Epithelial	B	Other annotated	0.0424941985261094
+Epithelial	B	Unannotated	-0.01373070115709675
+Epithelial	CD4_T	Chemokine	0.4722735180459373
+Epithelial	CD4_T	ECM-receptor	0.13608177580546066
+Epithelial	CD4_T	Immune checkpoint	
+Epithelial	CD4_T	Other annotated	0.052203391148850406
+Epithelial	CD4_T	Unannotated	-0.02916467905023425
+Epithelial	CD8_T	Chemokine	0.30256237295348276
+Epithelial	CD8_T	ECM-receptor	0.1725550977576793
+Epithelial	CD8_T	Growth factor	
+Epithelial	CD8_T	Immune checkpoint	-0.25444902913883555
+Epithelial	CD8_T	Other annotated	0.06607647557633761
+Epithelial	CD8_T	Unannotated	-0.06732551499851294
+Epithelial	Dendritic	Chemokine	0.2830786193522878
+Epithelial	Dendritic	ECM-receptor	0.21515218863629615
+Epithelial	Dendritic	Growth factor	0.16143053488484913
+Epithelial	Dendritic	Immune checkpoint	-0.5026542406073524
+Epithelial	Dendritic	Other annotated	0.03870295122989106
+Epithelial	Dendritic	Unannotated	-0.0226210966098855
+Epithelial	Endothelial	Chemokine	
+Epithelial	Endothelial	ECM-receptor	-0.3304506202874916
+Epithelial	Endothelial	Growth factor	0.058816070330224055
+Epithelial	Endothelial	Other annotated	-0.005355754122849951
+Epithelial	Endothelial	Unannotated	-0.00556692749588005
+Epithelial	Enteric_glial	Chemokine	
+Epithelial	Enteric_glial	ECM-receptor	0.25257166119361635
+Epithelial	Enteric_glial	Growth factor	0.0861322677169463
+Epithelial	Enteric_glial	Other annotated	0.2567885321040516
+Epithelial	Enteric_glial	Unannotated	-0.039325247187897844
+Epithelial	Epithelial	Chemokine	
+Epithelial	Epithelial	ECM-receptor	0.182444774204981
+Epithelial	Epithelial	Growth factor	0.09459246908511965
+Epithelial	Epithelial	Other annotated	-0.0073005868332351
+Epithelial	Epithelial	Unannotated	-0.0198143993190421
+Epithelial	Fibroblast	Chemokine	-0.3822239630578736
+Epithelial	Fibroblast	ECM-receptor	-0.0009527028784813503
+Epithelial	Fibroblast	Growth factor	-0.16053843636249115
+Epithelial	Fibroblast	Other annotated	0.0907418581310579
+Epithelial	Fibroblast	Unannotated	-0.01048892406961115
+Epithelial	Macrophage	Chemokine	0.24288987064727874
+Epithelial	Macrophage	ECM-receptor	0.17890642934899675
+Epithelial	Macrophage	Growth factor	-0.100962358491008
+Epithelial	Macrophage	Immune checkpoint	-0.3953154457569288
+Epithelial	Macrophage	Other annotated	0.0703389255396302
+Epithelial	Macrophage	Unannotated	-0.0218630489351161
+Epithelial	Mast	Chemokine	
+Epithelial	Mast	ECM-receptor	0.1656286224027077
+Epithelial	Mast	Growth factor	0.2595944583368641
+Epithelial	Mast	Immune checkpoint	-0.281887823734316
+Epithelial	Mast	Other annotated	-0.1257899169799872
+Epithelial	Mast	Unannotated	-0.008109211836060549
+Epithelial	NK	Chemokine	0.3650649569546368
+Epithelial	NK	ECM-receptor	0.14076107722092668
+Epithelial	NK	Growth factor	0.0088127397648083
+Epithelial	NK	Immune checkpoint	
+Epithelial	NK	Other annotated	0.09190485938206995
+Epithelial	NK	Unannotated	-0.03172242635585275
+Epithelial	Neutrophil	Chemokine	0.4563651662192553
+Epithelial	Neutrophil	ECM-receptor	0.31405445864005976
+Epithelial	Neutrophil	Growth factor	-0.0179743698161739
+Epithelial	Neutrophil	Immune checkpoint	-0.6390468430393426
+Epithelial	Neutrophil	Other annotated	0.04360083931957105
+Epithelial	Neutrophil	Unannotated	-0.0255809718944345
+Epithelial	Pericyte	Chemokine	
+Epithelial	Pericyte	ECM-receptor	0.07190923190499131
+Epithelial	Pericyte	Growth factor	-0.1473674309110434
+Epithelial	Pericyte	Other annotated	-0.04881774730858075
+Epithelial	Pericyte	Unannotated	0.00059667710763515
+Epithelial	Smooth_muscle	Chemokine	
+Epithelial	Smooth_muscle	ECM-receptor	0.10599338521874466
+Epithelial	Smooth_muscle	Growth factor	-0.34070551176266517
+Epithelial	Smooth_muscle	Other annotated	0.1896615092764239
+Epithelial	Smooth_muscle	Unannotated	-0.025139523040381098
+Fibroblast	B	Chemokine	-0.3703214556282248
+Fibroblast	B	ECM-receptor	0.0021265003103155995
+Fibroblast	B	Other annotated	-0.13548300873650831
+Fibroblast	B	Unannotated	0.028241570918784598
+Fibroblast	CD4_T	Chemokine	-0.27278780070527
+Fibroblast	CD4_T	ECM-receptor	0.0749974650424927
+Fibroblast	CD4_T	Immune checkpoint	
+Fibroblast	CD4_T	Other annotated	0.0178522768522145
+Fibroblast	CD4_T	Unannotated	-0.0166743325479519
+Fibroblast	CD8_T	Chemokine	-0.20348477856200065
+Fibroblast	CD8_T	ECM-receptor	0.1568662990917763
+Fibroblast	CD8_T	Immune checkpoint	
+Fibroblast	CD8_T	Other annotated	0.1193531274031682
+Fibroblast	CD8_T	Unannotated	-0.0273754043163047
+Fibroblast	Dendritic	Chemokine	-0.26171706198874256
+Fibroblast	Dendritic	ECM-receptor	0.13618454698883364
+Fibroblast	Dendritic	Growth factor	-0.5255247712272606
+Fibroblast	Dendritic	Immune checkpoint	
+Fibroblast	Dendritic	Other annotated	0.0389808828038004
+Fibroblast	Dendritic	Unannotated	-0.00916594474736315
+Fibroblast	Endothelial	Chemokine	-0.22527834483184656
+Fibroblast	Endothelial	ECM-receptor	-0.12849917093332705
+Fibroblast	Endothelial	Growth factor	-0.16707564044590373
+Fibroblast	Endothelial	Other annotated	-0.07129759393255725
+Fibroblast	Endothelial	Unannotated	0.008181019564238199
+Fibroblast	Enteric_glial	Chemokine	-0.47526907189123707
+Fibroblast	Enteric_glial	ECM-receptor	0.20283016682307545
+Fibroblast	Enteric_glial	Growth factor	-0.21589295130303027
+Fibroblast	Enteric_glial	Other annotated	0.1513421539431802
+Fibroblast	Enteric_glial	Unannotated	-0.02454624445956155
+Fibroblast	Epithelial	Chemokine	-0.0883925996926603
+Fibroblast	Epithelial	ECM-receptor	0.2277705410341174
+Fibroblast	Epithelial	Growth factor	-0.269568596260671
+Fibroblast	Epithelial	Other annotated	-0.009751808469748751
+Fibroblast	Epithelial	Unannotated	-0.0224104553963645
+Fibroblast	Fibroblast	Chemokine	-0.47417542516567796
+Fibroblast	Fibroblast	ECM-receptor	-0.08346520344484934
+Fibroblast	Fibroblast	Growth factor	-0.45691713641176984
+Fibroblast	Fibroblast	Other annotated	0.0038969461131428
+Fibroblast	Fibroblast	Unannotated	0.00810828925293625
+Fibroblast	Macrophage	Chemokine	-0.1062542124176331
+Fibroblast	Macrophage	ECM-receptor	0.241896447698291
+Fibroblast	Macrophage	Growth factor	-0.4676960666976244
+Fibroblast	Macrophage	Immune checkpoint	
+Fibroblast	Macrophage	Other annotated	-0.0218850720821143
+Fibroblast	Macrophage	Unannotated	-0.0103121438109391
+Fibroblast	Mast	Chemokine	0.15989295170872997
+Fibroblast	Mast	ECM-receptor	0.0789490043743316
+Fibroblast	Mast	Growth factor	-0.361564024922132
+Fibroblast	Mast	Immune checkpoint	
+Fibroblast	Mast	Other annotated	-0.0126174609147221
+Fibroblast	Mast	Unannotated	-0.01495310153581805
+Fibroblast	NK	Chemokine	-0.35324112697396304
+Fibroblast	NK	ECM-receptor	0.16144519424193354
+Fibroblast	NK	Growth factor	-0.6542575042858261
+Fibroblast	NK	Immune checkpoint	
+Fibroblast	NK	Other annotated	0.0410984374449721
+Fibroblast	NK	Unannotated	-0.01724487854088315
+Fibroblast	Neutrophil	Chemokine	-0.0235391370506513
+Fibroblast	Neutrophil	ECM-receptor	0.2763529735690702
+Fibroblast	Neutrophil	Growth factor	-0.4667573378554225
+Fibroblast	Neutrophil	Immune checkpoint	
+Fibroblast	Neutrophil	Other annotated	0.0561768653750975
+Fibroblast	Neutrophil	Unannotated	-0.03847746447630995
+Fibroblast	Pericyte	Chemokine	-0.5489103425309333
+Fibroblast	Pericyte	ECM-receptor	-0.0022499251378242497
+Fibroblast	Pericyte	Growth factor	-0.4301438572424381
+Fibroblast	Pericyte	Other annotated	-0.20202257916648642
+Fibroblast	Pericyte	Unannotated	0.0048089943844817
+Fibroblast	Smooth_muscle	Chemokine	0.20657444204299302
+Fibroblast	Smooth_muscle	ECM-receptor	0.128620014400143
+Fibroblast	Smooth_muscle	Growth factor	-0.34941253737064465
+Fibroblast	Smooth_muscle	Other annotated	0.0553213747180557
+Fibroblast	Smooth_muscle	Unannotated	-0.01180648716624335
+Macrophage	B	Chemokine	-0.1860541172668121
+Macrophage	B	ECM-receptor	0.05949875072277995
+Macrophage	B	Other annotated	-0.005125564094482751
+Macrophage	B	Unannotated	0.00012873231432440017
+Macrophage	CD4_T	Chemokine	-0.21473562241709981
+Macrophage	CD4_T	ECM-receptor	0.15473074001895876
+Macrophage	CD4_T	Immune checkpoint	-0.07601494254878695
+Macrophage	CD4_T	Other annotated	-0.0203859900836501
+Macrophage	CD4_T	Unannotated	0.00144118990171015
+Macrophage	CD8_T	Chemokine	-0.21722162938066744
+Macrophage	CD8_T	ECM-receptor	0.31284195049005176
+Macrophage	CD8_T	Immune checkpoint	-0.24307203764274438
+Macrophage	CD8_T	Other annotated	-0.00517126271406885
+Macrophage	CD8_T	Unannotated	-0.00113774550102295
+Macrophage	Dendritic	Chemokine	-0.2744254434059809
+Macrophage	Dendritic	ECM-receptor	0.11394385718193305
+Macrophage	Dendritic	Growth factor	-0.6216696756859216
+Macrophage	Dendritic	Immune checkpoint	-0.3150914022702558
+Macrophage	Dendritic	Other annotated	0.0212604932708134
+Macrophage	Dendritic	Unannotated	0.00131188791428715
+Macrophage	Endothelial	Chemokine	-0.3000380868674881
+Macrophage	Endothelial	ECM-receptor	-0.21329521499776977
+Macrophage	Endothelial	Growth factor	-0.1949005996495227
+Macrophage	Endothelial	IL-1	
+Macrophage	Endothelial	Other annotated	-0.025154498647510452
+Macrophage	Endothelial	Unannotated	0.01306840203949275
+Macrophage	Enteric_glial	Chemokine	-0.33383340179716964
+Macrophage	Enteric_glial	ECM-receptor	0.29708588770739935
+Macrophage	Enteric_glial	Growth factor	-0.20221879070466947
+Macrophage	Enteric_glial	Other annotated	-0.0037340875307706
+Macrophage	Enteric_glial	Unannotated	-0.0079003072297162
+Macrophage	Epithelial	Chemokine	-0.2060554049563028
+Macrophage	Epithelial	ECM-receptor	0.2678400550635004
+Macrophage	Epithelial	Growth factor	-0.3981912806253331
+Macrophage	Epithelial	Other annotated	-0.04831502745732275
+Macrophage	Epithelial	Unannotated	-0.0027131589508066
+Macrophage	Fibroblast	Chemokine	-0.3754894926867155
+Macrophage	Fibroblast	ECM-receptor	0.0609339040442952
+Macrophage	Fibroblast	Growth factor	-0.4925563712347696
+Macrophage	Fibroblast	IL-1	
+Macrophage	Fibroblast	Other annotated	-0.03750052545248955
+Macrophage	Fibroblast	Unannotated	0.013215953039416299
+Macrophage	Macrophage	Chemokine	-0.3596085239254426
+Macrophage	Macrophage	ECM-receptor	0.13391893275993916
+Macrophage	Macrophage	Growth factor	-0.3739771525476193
+Macrophage	Macrophage	IL-1	
+Macrophage	Macrophage	Immune checkpoint	-0.25232298469280484
+Macrophage	Macrophage	Other annotated	-0.05745356314316905
+Macrophage	Macrophage	Unannotated	0.01002019435513175
+Macrophage	Mast	Chemokine	0.15902090659592016
+Macrophage	Mast	ECM-receptor	0.10448878510507764
+Macrophage	Mast	Growth factor	-0.0836410410918732
+Macrophage	Mast	Immune checkpoint	0.11942061585015346
+Macrophage	Mast	Other annotated	-0.045238185127982306
+Macrophage	Mast	Unannotated	-0.00830157555581465
+Macrophage	NK	Chemokine	-0.30727941951392945
+Macrophage	NK	ECM-receptor	0.160621383540882
+Macrophage	NK	Growth factor	-0.6544291836878979
+Macrophage	NK	Immune checkpoint	-0.09384894077634809
+Macrophage	NK	Other annotated	-0.05016962836007085
+Macrophage	NK	Unannotated	0.00713028789576865
+Macrophage	Neutrophil	Chemokine	-0.2323509963292952
+Macrophage	Neutrophil	ECM-receptor	0.25451871605679777
+Macrophage	Neutrophil	Growth factor	-0.4528273342787924
+Macrophage	Neutrophil	IL-1	
+Macrophage	Neutrophil	Immune checkpoint	-0.43270298311710614
+Macrophage	Neutrophil	Other annotated	-0.02480352607154495
+Macrophage	Neutrophil	Unannotated	0.00246356828179685
+Macrophage	Pericyte	Chemokine	-0.4422749345129995
+Macrophage	Pericyte	ECM-receptor	0.1103021282235932
+Macrophage	Pericyte	Growth factor	-0.28390733180583305
+Macrophage	Pericyte	IL-1	
+Macrophage	Pericyte	Other annotated	-0.1414209543882996
+Macrophage	Pericyte	Unannotated	0.020916862535769
+Macrophage	Smooth_muscle	Chemokine	0.09050909369759391
+Macrophage	Smooth_muscle	ECM-receptor	0.06650251352480965
+Macrophage	Smooth_muscle	Growth factor	-0.5350087429038016
+Macrophage	Smooth_muscle	Other annotated	-0.1420316656467597
+Macrophage	Smooth_muscle	Unannotated	0.0144403840699244
+Mast	B	ECM-receptor	0.0653926255300228
+Mast	B	Other annotated	0.11390659879676535
+Mast	B	Unannotated	-0.0219514906470268
+Mast	CD4_T	Chemokine	0.14240372631591225
+Mast	CD4_T	ECM-receptor	-0.0532182281506209
+Mast	CD4_T	Immune checkpoint	
+Mast	CD4_T	Other annotated	-0.05422467600826965
+Mast	CD4_T	Unannotated	0.0021279227603384
+Mast	CD8_T	Chemokine	0.02546551654970275
+Mast	CD8_T	ECM-receptor	0.1279477861003919
+Mast	CD8_T	Immune checkpoint	
+Mast	CD8_T	Other annotated	-0.07469520216436144
+Mast	CD8_T	Unannotated	0.0003195364143121001
+Mast	Dendritic	ECM-receptor	-0.044529070061066
+Mast	Dendritic	Growth factor	
+Mast	Dendritic	Immune checkpoint	
+Mast	Dendritic	Other annotated	0.04765746391592875
+Mast	Dendritic	Unannotated	-0.0225156209663361
+Mast	Endothelial	ECM-receptor	
+Mast	Endothelial	Growth factor	-0.07320472854955964
+Mast	Endothelial	Other annotated	0.19518755539830596
+Mast	Endothelial	Unannotated	-0.0006158854316836
+Mast	Enteric_glial	ECM-receptor	0.1759343808947861
+Mast	Enteric_glial	Growth factor	-0.3145640796146448
+Mast	Enteric_glial	Other annotated	0.25849268368197964
+Mast	Enteric_glial	Unannotated	-0.0176247696434427
+Mast	Epithelial	ECM-receptor	0.1579779982787678
+Mast	Epithelial	Growth factor	-0.24033673856940813
+Mast	Epithelial	Other annotated	0.04239790472634655
+Mast	Epithelial	Unannotated	-0.00823872525416475
+Mast	Fibroblast	ECM-receptor	-0.0989404777422127
+Mast	Fibroblast	Growth factor	-0.1994157906136508
+Mast	Fibroblast	Other annotated	0.12160973229026101
+Mast	Fibroblast	Unannotated	-0.00162568562142215
+Mast	Macrophage	ECM-receptor	0.1991281860026408
+Mast	Macrophage	Growth factor	-0.2836439909425105
+Mast	Macrophage	Immune checkpoint	
+Mast	Macrophage	Other annotated	-0.07512801844125744
+Mast	Macrophage	Unannotated	0.0152747886324767
+Mast	Mast	ECM-receptor	-0.0501535181641188
+Mast	Mast	Growth factor	0.0465419456563409
+Mast	Mast	Other annotated	-0.1616614828093726
+Mast	Mast	Unannotated	0.0074356886264969006
+Mast	NK	Chemokine	0.0451333410380554
+Mast	NK	ECM-receptor	0.0360371803261966
+Mast	NK	Growth factor	
+Mast	NK	Immune checkpoint	
+Mast	NK	Other annotated	-0.02014448215085005
+Mast	NK	Unannotated	-0.006753083415094999
+Mast	Neutrophil	ECM-receptor	0.200644860135941
+Mast	Neutrophil	Growth factor	-0.09678652324422055
+Mast	Neutrophil	Other annotated	-0.035454270555292
+Mast	Neutrophil	Unannotated	-0.0002957992080108
+Mast	Pericyte	ECM-receptor	-0.0036512226759491
+Mast	Pericyte	Growth factor	-0.16877524164603924
+Mast	Pericyte	Other annotated	-0.028729244171657252
+Mast	Pericyte	Unannotated	0.0007381535071458
+Mast	Smooth_muscle	ECM-receptor	0.1198625491795864
+Mast	Smooth_muscle	Growth factor	-0.356586689842674
+Mast	Smooth_muscle	Other annotated	0.2620964204231101
+Mast	Smooth_muscle	Unannotated	-0.0177392962465058
+NK	B	Chemokine	-0.0313885890528832
+NK	B	ECM-receptor	-0.0513492347114642
+NK	B	Growth factor	
+NK	B	Immune checkpoint	
+NK	B	Other annotated	0.2959193993792017
+NK	B	Unannotated	-0.047443705636067354
+NK	CD4_T	Chemokine	0.22082053397166435
+NK	CD4_T	ECM-receptor	-0.0795044729277699
+NK	CD4_T	Growth factor	
+NK	CD4_T	Other annotated	0.19837854270240346
+NK	CD4_T	Unannotated	-0.02269102951428275
+NK	CD8_T	Chemokine	0.09605184832049116
+NK	CD8_T	ECM-receptor	0.10940271493506346
+NK	CD8_T	Growth factor	
+NK	CD8_T	Other annotated	0.3821695937663353
+NK	CD8_T	Unannotated	-0.0537521676672066
+NK	Dendritic	Chemokine	0.3443312576410174
+NK	Dendritic	ECM-receptor	0.1380143598576631
+NK	Dendritic	Growth factor	0.4561591873956928
+NK	Dendritic	Immune checkpoint	-0.3097218468459232
+NK	Dendritic	Other annotated	0.11178035262917205
+NK	Dendritic	Unannotated	-0.04457855816208315
+NK	Endothelial	Chemokine	-0.12260598022596285
+NK	Endothelial	ECM-receptor	-0.3877984952280359
+NK	Endothelial	Growth factor	0.2297546878773901
+NK	Endothelial	Immune checkpoint	-0.2468574552063046
+NK	Endothelial	Other annotated	0.30797659647604986
+NK	Endothelial	Unannotated	-0.0171416248987952
+NK	Enteric_glial	Chemokine	
+NK	Enteric_glial	ECM-receptor	0.10475566859870734
+NK	Enteric_glial	Growth factor	0.23931542864077945
+NK	Enteric_glial	Other annotated	0.36051717762711516
+NK	Enteric_glial	Unannotated	-0.036289896033108296
+NK	Epithelial	Chemokine	
+NK	Epithelial	ECM-receptor	0.1324764038608132
+NK	Epithelial	Growth factor	0.5060961119055958
+NK	Epithelial	Other annotated	0.1852296448415727
+NK	Epithelial	Unannotated	-0.0413011969554018
+NK	Fibroblast	Chemokine	-0.1766155737799637
+NK	Fibroblast	ECM-receptor	-0.1879022809797474
+NK	Fibroblast	Growth factor	-0.05084429863908105
+NK	Fibroblast	Immune checkpoint	
+NK	Fibroblast	Other annotated	0.27048798747863356
+NK	Fibroblast	Unannotated	-0.00663795137587675
+NK	Macrophage	Chemokine	-0.05226294540316605
+NK	Macrophage	ECM-receptor	0.17459414440301751
+NK	Macrophage	Growth factor	-0.08301455210281225
+NK	Macrophage	Immune checkpoint	-0.03371514999319131
+NK	Macrophage	Other annotated	0.24189625330610925
+NK	Macrophage	Unannotated	-0.04035113721174305
+NK	Mast	Chemokine	
+NK	Mast	ECM-receptor	-0.1505086781839823
+NK	Mast	Growth factor	0.0693037856367017
+NK	Mast	Other annotated	0.28858068081451865
+NK	Mast	Unannotated	0.0091367699243765
+NK	NK	Chemokine	0.1820843794526878
+NK	NK	ECM-receptor	0.07580430836636914
+NK	NK	Growth factor	0.0516057466620222
+NK	NK	Other annotated	0.33220907154785184
+NK	NK	Unannotated	-0.03930424386503895
+NK	Neutrophil	Chemokine	0.4272141758338946
+NK	Neutrophil	ECM-receptor	0.1576112139249603
+NK	Neutrophil	Growth factor	0.0285239189041916
+NK	Neutrophil	Other annotated	0.2158453595737393
+NK	Neutrophil	Unannotated	-0.05671161074215205
+NK	Pericyte	Chemokine	
+NK	Pericyte	ECM-receptor	-0.10898558984750205
+NK	Pericyte	Growth factor	0.0489675812311993
+NK	Pericyte	Other annotated	0.014685272696360205
+NK	Pericyte	Unannotated	-0.0079480542396431
+NK	Smooth_muscle	Chemokine	
+NK	Smooth_muscle	ECM-receptor	0.11206242570660276
+NK	Smooth_muscle	Growth factor	0.2140034490653396
+NK	Smooth_muscle	Other annotated	0.20079154998728585
+NK	Smooth_muscle	Unannotated	-0.01965484049245825
+Neutrophil	B	Chemokine	0.1003694961549844
+Neutrophil	B	ECM-receptor	-0.08303089021900555
+Neutrophil	B	Growth factor	
+Neutrophil	B	Other annotated	0.1125562878982582
+Neutrophil	B	Unannotated	0.00336262148056925
+Neutrophil	CD4_T	Chemokine	0.34411110745654916
+Neutrophil	CD4_T	ECM-receptor	-0.03830717116423685
+Neutrophil	CD4_T	Immune checkpoint	
+Neutrophil	CD4_T	Other annotated	0.056275148931922904
+Neutrophil	CD4_T	Unannotated	-0.0003921622440695501
+Neutrophil	CD8_T	Chemokine	0.28232221744313923
+Neutrophil	CD8_T	ECM-receptor	0.13339622630667344
+Neutrophil	CD8_T	Growth factor	
+Neutrophil	CD8_T	Immune checkpoint	0.01335542952903785
+Neutrophil	CD8_T	Other annotated	0.09123792615770929
+Neutrophil	CD8_T	Unannotated	-0.03032319190064695
+Neutrophil	Dendritic	Chemokine	
+Neutrophil	Dendritic	ECM-receptor	0.0321120995009544
+Neutrophil	Dendritic	Growth factor	0.2231505326513613
+Neutrophil	Dendritic	IL-1	
+Neutrophil	Dendritic	Immune checkpoint	-0.17709930114058314
+Neutrophil	Dendritic	Other annotated	0.0155885518920503
+Neutrophil	Dendritic	Unannotated	0.0028212587221466993
+Neutrophil	Endothelial	Chemokine	0.387361089368334
+Neutrophil	Endothelial	ECM-receptor	-0.2852654925837345
+Neutrophil	Endothelial	Growth factor	0.114539009277006
+Neutrophil	Endothelial	IL-1	0.1649764907942416
+Neutrophil	Endothelial	Other annotated	-0.008535389668121802
+Neutrophil	Endothelial	Unannotated	-0.0117982239417284
+Neutrophil	Enteric_glial	Chemokine	
+Neutrophil	Enteric_glial	ECM-receptor	0.142066846635833
+Neutrophil	Enteric_glial	Growth factor	0.2212944945967763
+Neutrophil	Enteric_glial	Other annotated	0.2776099810055882
+Neutrophil	Enteric_glial	Unannotated	-0.02678318878902775
+Neutrophil	Epithelial	Chemokine	
+Neutrophil	Epithelial	ECM-receptor	0.1592155286594215
+Neutrophil	Epithelial	Growth factor	0.1129913335560549
+Neutrophil	Epithelial	IL-1	
+Neutrophil	Epithelial	Other annotated	0.12302747876724696
+Neutrophil	Epithelial	Unannotated	-0.0238188604907019
+Neutrophil	Fibroblast	Chemokine	-0.3855450007068203
+Neutrophil	Fibroblast	ECM-receptor	-0.17688702710346105
+Neutrophil	Fibroblast	Growth factor	-0.14559366327027873
+Neutrophil	Fibroblast	IL-1	0.43870966574857684
+Neutrophil	Fibroblast	Other annotated	0.1735922750559847
+Neutrophil	Fibroblast	Unannotated	-0.00953503618822305
+Neutrophil	Macrophage	Chemokine	0.0054450785329276
+Neutrophil	Macrophage	ECM-receptor	0.1292690487931226
+Neutrophil	Macrophage	Growth factor	-0.0624679914513936
+Neutrophil	Macrophage	IL-1	0.6969741249332095
+Neutrophil	Macrophage	Immune checkpoint	-0.0443882041063835
+Neutrophil	Macrophage	Other annotated	0.00905135231471875
+Neutrophil	Macrophage	Unannotated	-0.0026600639861961
+Neutrophil	Mast	Chemokine	
+Neutrophil	Mast	ECM-receptor	-0.12103475215345436
+Neutrophil	Mast	Growth factor	0.0392451572228415
+Neutrophil	Mast	Immune checkpoint	0.20502984908785793
+Neutrophil	Mast	Other annotated	0.036774171224125
+Neutrophil	Mast	Unannotated	-0.0018625646137586
+Neutrophil	NK	Chemokine	0.3070360705263562
+Neutrophil	NK	ECM-receptor	0.07662300866466715
+Neutrophil	NK	Growth factor	-0.0747201499113941
+Neutrophil	NK	IL-1	
+Neutrophil	NK	Immune checkpoint	
+Neutrophil	NK	Other annotated	0.11815921741168545
+Neutrophil	NK	Unannotated	-0.009254919599273749
+Neutrophil	Neutrophil	Chemokine	0.4484985965417806
+Neutrophil	Neutrophil	ECM-receptor	0.1701746155543458
+Neutrophil	Neutrophil	Growth factor	-0.165047141304877
+Neutrophil	Neutrophil	IL-1	0.5361330512018723
+Neutrophil	Neutrophil	Immune checkpoint	-0.35173058642631755
+Neutrophil	Neutrophil	Other annotated	0.046321347795471396
+Neutrophil	Neutrophil	Unannotated	-0.04354969304580525
+Neutrophil	Pericyte	Chemokine	
+Neutrophil	Pericyte	ECM-receptor	-0.0828714867076121
+Neutrophil	Pericyte	Growth factor	0.1591823100861506
+Neutrophil	Pericyte	IL-1	
+Neutrophil	Pericyte	Other annotated	0.08123475543148656
+Neutrophil	Pericyte	Unannotated	-0.0078994893817153
+Neutrophil	Smooth_muscle	Chemokine	
+Neutrophil	Smooth_muscle	ECM-receptor	0.1156631066296011
+Neutrophil	Smooth_muscle	Growth factor	-0.0832959827654996
+Neutrophil	Smooth_muscle	IL-1	
+Neutrophil	Smooth_muscle	Other annotated	0.02390589763707305
+Neutrophil	Smooth_muscle	Unannotated	-0.01406523946132325
+Pericyte	B	Chemokine	-0.06975488412389211
+Pericyte	B	ECM-receptor	0.00886422597812265
+Pericyte	B	Other annotated	-0.1861161438313464
+Pericyte	B	Unannotated	0.0009902405862531002
+Pericyte	CD4_T	Chemokine	-0.12771525296617336
+Pericyte	CD4_T	ECM-receptor	0.11235007069073916
+Pericyte	CD4_T	Other annotated	0.0157488140266488
+Pericyte	CD4_T	Unannotated	-0.024406549405561598
+Pericyte	CD8_T	Chemokine	-0.182701266430649
+Pericyte	CD8_T	ECM-receptor	0.1682654227365611
+Pericyte	CD8_T	Other annotated	0.03828449346757915
+Pericyte	CD8_T	Unannotated	-0.02821518401587545
+Pericyte	Dendritic	Chemokine	
+Pericyte	Dendritic	ECM-receptor	0.13359001991517794
+Pericyte	Dendritic	Growth factor	-0.0739931899204087
+Pericyte	Dendritic	Other annotated	0.03384639953170865
+Pericyte	Dendritic	Unannotated	-0.017608154757133402
+Pericyte	Endothelial	Chemokine	-0.7936499324783731
+Pericyte	Endothelial	ECM-receptor	-0.5419670775327584
+Pericyte	Endothelial	Growth factor	-0.15851069710799381
+Pericyte	Endothelial	Other annotated	-0.15316759156275928
+Pericyte	Endothelial	Unannotated	0.0132569197348195
+Pericyte	Enteric_glial	Chemokine	
+Pericyte	Enteric_glial	ECM-receptor	0.23835815198982224
+Pericyte	Enteric_glial	Growth factor	0.41571677018074904
+Pericyte	Enteric_glial	Other annotated	-0.0474319552846735
+Pericyte	Enteric_glial	Unannotated	-0.02323979694163435
+Pericyte	Epithelial	Chemokine	
+Pericyte	Epithelial	ECM-receptor	0.19370737210780034
+Pericyte	Epithelial	Growth factor	-0.11555097407555445
+Pericyte	Epithelial	Other annotated	-0.02549586100981295
+Pericyte	Epithelial	Unannotated	-0.0251182715295707
+Pericyte	Fibroblast	Chemokine	-0.2332748068472624
+Pericyte	Fibroblast	ECM-receptor	-0.04287801319908395
+Pericyte	Fibroblast	Growth factor	-0.13091516535817746
+Pericyte	Fibroblast	Other annotated	-0.062109249476887805
+Pericyte	Fibroblast	Unannotated	0.00175615410851115
+Pericyte	Macrophage	Chemokine	0.021585958165009606
+Pericyte	Macrophage	ECM-receptor	0.23974329909723058
+Pericyte	Macrophage	Growth factor	0.0321901402806436
+Pericyte	Macrophage	Other annotated	-0.02946539930020705
+Pericyte	Macrophage	Unannotated	-0.0078719364531574
+Pericyte	Mast	ECM-receptor	0.12255627039311726
+Pericyte	Mast	Growth factor	0.2302589445303995
+Pericyte	Mast	Other annotated	-0.0070029237802049
+Pericyte	Mast	Unannotated	-0.03590458522517345
+Pericyte	NK	Chemokine	-0.24983971892451026
+Pericyte	NK	ECM-receptor	0.1795544388878999
+Pericyte	NK	Growth factor	0.5259047190565577
+Pericyte	NK	Other annotated	0.09669800210552634
+Pericyte	NK	Unannotated	-0.02176636084859975
+Pericyte	Neutrophil	Chemokine	0.16925203490619345
+Pericyte	Neutrophil	ECM-receptor	0.34266410474947395
+Pericyte	Neutrophil	Growth factor	0.0480629015561027
+Pericyte	Neutrophil	Other annotated	0.0020589842188232996
+Pericyte	Neutrophil	Unannotated	-0.03363213685257105
+Pericyte	Pericyte	Chemokine	-0.4484287481615093
+Pericyte	Pericyte	ECM-receptor	-0.11477336126754714
+Pericyte	Pericyte	Growth factor	-0.0373326902240631
+Pericyte	Pericyte	Other annotated	-0.3048084190127587
+Pericyte	Pericyte	Unannotated	0.02422828110018395
+Pericyte	Smooth_muscle	Chemokine	
+Pericyte	Smooth_muscle	ECM-receptor	0.14190558557600624
+Pericyte	Smooth_muscle	Growth factor	0.0659622153280195
+Pericyte	Smooth_muscle	Other annotated	-0.0607563501829782
+Pericyte	Smooth_muscle	Unannotated	-0.012798093252155151
+Smooth_muscle	B	Chemokine	
+Smooth_muscle	B	ECM-receptor	-0.048405327900795395
+Smooth_muscle	B	Growth factor	
+Smooth_muscle	B	Other annotated	0.02072797042399035
+Smooth_muscle	B	Unannotated	0.0060699847943125
+Smooth_muscle	CD4_T	Chemokine	
+Smooth_muscle	CD4_T	ECM-receptor	-0.1049830269997632
+Smooth_muscle	CD4_T	Other annotated	0.18630981586618595
+Smooth_muscle	CD4_T	Unannotated	0.01492926834947605
+Smooth_muscle	CD8_T	Chemokine	
+Smooth_muscle	CD8_T	ECM-receptor	0.03103597433750335
+Smooth_muscle	CD8_T	Growth factor	
+Smooth_muscle	CD8_T	Other annotated	0.3480938681016744
+Smooth_muscle	CD8_T	Unannotated	-0.0248533434409172
+Smooth_muscle	Dendritic	Chemokine	
+Smooth_muscle	Dendritic	ECM-receptor	0.02660365030333765
+Smooth_muscle	Dendritic	Growth factor	
+Smooth_muscle	Dendritic	Other annotated	0.14886837916250426
+Smooth_muscle	Dendritic	Unannotated	-0.0221133838613709
+Smooth_muscle	Endothelial	Chemokine	
+Smooth_muscle	Endothelial	ECM-receptor	-0.23399526094111964
+Smooth_muscle	Endothelial	Growth factor	0.017125314418298898
+Smooth_muscle	Endothelial	Other annotated	0.1031326674457072
+Smooth_muscle	Endothelial	Unannotated	0.0006875321735301713
+Smooth_muscle	Enteric_glial	ECM-receptor	0.0635018741101636
+Smooth_muscle	Enteric_glial	Growth factor	-0.1306491671923764
+Smooth_muscle	Enteric_glial	Other annotated	0.37247701545586687
+Smooth_muscle	Enteric_glial	Unannotated	-0.01671443043180595
+Smooth_muscle	Epithelial	Chemokine	
+Smooth_muscle	Epithelial	ECM-receptor	0.1299078537153736
+Smooth_muscle	Epithelial	Growth factor	-0.22712872459199254
+Smooth_muscle	Epithelial	Other annotated	0.13773998914790794
+Smooth_muscle	Epithelial	Unannotated	-0.02331000272477835
+Smooth_muscle	Fibroblast	Chemokine	
+Smooth_muscle	Fibroblast	ECM-receptor	-0.19706980654944606
+Smooth_muscle	Fibroblast	Growth factor	-0.22297096013508644
+Smooth_muscle	Fibroblast	Other annotated	0.1033433385745376
+Smooth_muscle	Fibroblast	Unannotated	0.00701169693931895
+Smooth_muscle	Macrophage	Chemokine	
+Smooth_muscle	Macrophage	ECM-receptor	0.14869828002321356
+Smooth_muscle	Macrophage	Growth factor	-0.18120799985083447
+Smooth_muscle	Macrophage	Other annotated	0.21155483414044965
+Smooth_muscle	Macrophage	Unannotated	-0.019247353276739647
+Smooth_muscle	Mast	ECM-receptor	-0.0947626500476498
+Smooth_muscle	Mast	Growth factor	-0.1347708614658095
+Smooth_muscle	Mast	Other annotated	0.24229783480714773
+Smooth_muscle	Mast	Unannotated	0.042098136719709606
+Smooth_muscle	NK	Chemokine	
+Smooth_muscle	NK	ECM-receptor	0.023820362695029202
+Smooth_muscle	NK	Growth factor	0.038110204705820896
+Smooth_muscle	NK	Other annotated	0.2364300509951662
+Smooth_muscle	NK	Unannotated	-0.0212451265711794
+Smooth_muscle	Neutrophil	Chemokine	
+Smooth_muscle	Neutrophil	ECM-receptor	0.1606765485583206
+Smooth_muscle	Neutrophil	Growth factor	-0.4835276328014051
+Smooth_muscle	Neutrophil	Other annotated	0.21938630331225134
+Smooth_muscle	Neutrophil	Unannotated	-0.04221924413864975
+Smooth_muscle	Pericyte	Chemokine	
+Smooth_muscle	Pericyte	ECM-receptor	-0.1911964796344537
+Smooth_muscle	Pericyte	Growth factor	-0.00201616286293325
+Smooth_muscle	Pericyte	Other annotated	0.1014319768088648
+Smooth_muscle	Pericyte	Unannotated	0.0033122498926173
+Smooth_muscle	Smooth_muscle	Chemokine	
+Smooth_muscle	Smooth_muscle	ECM-receptor	0.055905872006866794
+Smooth_muscle	Smooth_muscle	Growth factor	-0.15051451785340228
+Smooth_muscle	Smooth_muscle	Other annotated	0.20771120311897046
+Smooth_muscle	Smooth_muscle	Unannotated	-0.004465495637626
